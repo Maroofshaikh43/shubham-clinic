@@ -3,7 +3,7 @@ import { CLINIC } from '../data/clinic';
 
 export function LocationSection() {
   return (
-    <section id="location" className="bg-white py-16 sm:py-20 lg:py-24">
+    <section id="location" className="bg-[#ecfdf5] py-16 sm:py-20 lg:py-24">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <h2 className="text-[clamp(1.75rem,3vw,2.25rem)] font-bold tracking-tight text-[#102a2a]">
           Find us in Baina
@@ -11,7 +11,7 @@ export function LocationSection() {
 
         <div className="mt-8 grid grid-cols-1 items-stretch gap-8 lg:grid-cols-12">
           <div className="lg:col-span-7">
-            <div className="h-[320px] w-full overflow-hidden rounded-3xl border border-[#dce8e6] bg-[#f4f9f8] sm:h-[380px] lg:h-full lg:min-h-[380px]">
+            <div className="h-[320px] w-full overflow-hidden rounded-3xl border border-[#c3ead9] bg-white shadow-sm sm:h-[380px] lg:h-full lg:min-h-[380px]">
               <iframe
                 title="Shubham Clinic, Opp. Post Office, Baina, Vasco da Gama"
                 src={CLINIC.mapEmbedUrl}
@@ -22,10 +22,10 @@ export function LocationSection() {
             </div>
           </div>
 
-          <div className="flex flex-col justify-between rounded-3xl border border-[#dce8e6] bg-[#f4f9f8] p-6 sm:p-8 lg:col-span-5">
+          <div className="flex flex-col justify-between rounded-3xl border border-[#c3ead9] bg-white p-6 shadow-sm sm:p-8 lg:col-span-5">
             <div className="space-y-6">
               <div className="flex items-start gap-3.5">
-                <span className="mt-0.5 inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#e3f4f1] text-[#0f766e]">
+                <span className="mt-0.5 inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#e3f7ee] text-[#0f766e]">
                   <MapPin className="h-5 w-5" aria-hidden="true" />
                 </span>
                 <div>
@@ -39,7 +39,7 @@ export function LocationSection() {
               </div>
 
               <div className="flex items-start gap-3.5">
-                <span className="mt-0.5 inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#e3f4f1] text-[#0f766e]">
+                <span className="mt-0.5 inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#e3f7ee] text-[#0f766e]">
                   <Phone className="h-5 w-5" aria-hidden="true" />
                 </span>
                 <div>
@@ -56,7 +56,7 @@ export function LocationSection() {
               </div>
 
               <div className="flex items-start gap-3.5">
-                <span className="mt-0.5 inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#e3f4f1] text-[#0f766e]">
+                <span className="mt-0.5 inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#e3f7ee] text-[#0f766e]">
                   <Clock className="h-5 w-5" aria-hidden="true" />
                 </span>
                 <div>

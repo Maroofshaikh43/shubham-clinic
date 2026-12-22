@@ -14,7 +14,7 @@ export const CLINIC = {
     'https://www.google.com/maps/dir/?api=1&destination=Shubham+Clinic,+Opp.+Post+Office,+Baina,+Vasco+da+Gama,+Goa+403802',
   mapEmbedUrl:
     'https://maps.google.com/maps?q=Shubham+Clinic,+Opp.+Post+Office,+Baina,+Vasco+da+Gama,+Goa+403802&t=&z=16&ie=UTF8&iwloc=&output=embed',
-  heroImage: '/src/assets/images/clinic_hero_sanctuary_1797936661280.jpg',
+  heroImage: '/src/assets/images/clinic_hero_illustration_1797937115707.jpg',
   emergencyLine: 'For medical emergencies, call 108.',
 } as const;
 
